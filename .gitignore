@@ -1,5 +1,9 @@
 .venv/
 __pycache__/
-*.pt
 .DS_Store
 data/
+runs/
+*.pt
+*.zip
+
+pretrained/

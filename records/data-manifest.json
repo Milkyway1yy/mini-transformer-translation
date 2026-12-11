@@ -1,0 +1,26 @@
+{
+  "archive_sha256": "d606361aa7312dcdfb15ef4fc51cb1e7ed8bc2dc608a7b192626cd36e8403106",
+  "source": "https://www.manythings.org/anki/cmn-eng.zip",
+  "seed": 17291,
+  "counts": {
+    "raw": 32028,
+    "filtered": 8,
+    "duplicate_pairs": 148,
+    "train": 27140,
+    "val": 1500,
+    "test": 1500
+  },
+  "previous_exposed_groups": 11992,
+  "new_test_exposed_overlap": 0,
+  "normalization": "NFKC; English lowercase; OpenCC t2s; punctuation/numeric variants grouped",
+  "split_sha256": {
+    "train": "e56e4b85ab22716bd7d3512947fcf6d509d0e9e54d55b6d4e2d8a6cbab430896",
+    "val": "819d008c3f354c312dfc520eabce4b360c538a0319d91a11134e208ed32bebbf",
+    "test": "82c056a275b5d089b9917ab77c36c6516c8e53dba0da8f423ade32e2899b9d8c"
+  },
+  "limits": "No semantic or scene-level deduplication; one reference per group.",
+  "tokenizer_sha256": {
+    "src": "6e3149bdcc39f50c8e237b8fecad790cc2953754e86a23455c66accfd3cf2955",
+    "tgt": "fe15f434c10d6c5b6275f2f01c20831550bd74b1357a2c247fd4ba7069102934"
+  }
+}

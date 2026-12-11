@@ -1,0 +1,53 @@
+{
+  "config": {
+    "model": {
+      "architecture": "transformer",
+      "d": 128,
+      "layers": 2,
+      "heads": 4,
+      "dropout": 0.15,
+      "position": true
+    },
+    "batch_size": 96,
+    "epochs": 20,
+    "lr": 0.001,
+    "warmup": 400,
+    "label_smoothing": 0.1
+  },
+  "seed": 42,
+  "device": "cpu",
+  "parameters": 2466208,
+  "torch": "2.14.1",
+  "source_sha256": {
+    "__init__.py": "57c875ca158ac36953be2713a7fcee46eb5e148f5f590afa402e63d023d43b91",
+    "data.py": "b41df5a81e1e93d396915135d1bfacf5b0010de3e61916c916a0b5b8fcaf7035",
+    "engine.py": "bc6151594af1cf0c67fab98f311ac26698f33ecd448f27c4773128fb1858ad7d",
+    "models.py": "3280285806821532675728ff512522845c610f07ce0e9bdb33a56d4be7184e0c"
+  },
+  "manifest": {
+    "archive_sha256": "d606361aa7312dcdfb15ef4fc51cb1e7ed8bc2dc608a7b192626cd36e8403106",
+    "source": "https://www.manythings.org/anki/cmn-eng.zip",
+    "seed": 17291,
+    "counts": {
+      "raw": 32028,
+      "filtered": 8,
+      "duplicate_pairs": 148,
+      "train": 27140,
+      "val": 1500,
+      "test": 1500
+    },
+    "previous_exposed_groups": 11992,
+    "new_test_exposed_overlap": 0,
+    "normalization": "NFKC; English lowercase; OpenCC t2s; punctuation/numeric variants grouped",
+    "split_sha256": {
+      "train": "e56e4b85ab22716bd7d3512947fcf6d509d0e9e54d55b6d4e2d8a6cbab430896",
+      "val": "819d008c3f354c312dfc520eabce4b360c538a0319d91a11134e208ed32bebbf",
+      "test": "82c056a275b5d089b9917ab77c36c6516c8e53dba0da8f423ade32e2899b9d8c"
+    },
+    "limits": "No semantic or scene-level deduplication; one reference per group.",
+    "tokenizer_sha256": {
+      "src": "6e3149bdcc39f50c8e237b8fecad790cc2953754e86a23455c66accfd3cf2955",
+      "tgt": "fe15f434c10d6c5b6275f2f01c20831550bd74b1357a2c247fd4ba7069102934"
+    }
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "metrics": {
+    "bleu": 28.603438317039654,
+    "chrf": 25.72731070922855,
+    "bleu_signature": "nrefs:1|case:mixed|eff:no|tok:zh|smooth:exp|version:2.6.0",
+    "chrf_signature": "nrefs:1|case:mixed|eff:yes|nc:6|nw:0|space:no|version:2.6.0"
+  },
+  "manifest_sha256": "af6a35e6775dbb521f7b6e1add9fd9a3fd6154d3fd65a83214604e44d81b1e97"
+}

@@ -1,0 +1,11 @@
+{
+  "runs/gru/seed-42/best.pt": "afae73c7a068b964cf21de24b40cb4177ee4c417f86eecaf5445f126ab03c61f",
+  "runs/gru/seed-43/best.pt": "9d6b8558ad730b763c33afc36dfb9573ab6bb4506b2f6791f8473468651a4847",
+  "runs/gru/seed-44/best.pt": "becd55b746f34e07b774441200585c2af0397c092d48e6b1c255696ba6c9f964",
+  "runs/no-position/seed-42/best.pt": "128e21c29544b1c3d9338909cf6558f2b56725a527d130a928681f51fb4e9475",
+  "runs/no-position/seed-43/best.pt": "a00851ab5ef8b32d34f0cf3681a4c20567852a89981c24b3684ad0b373e170d5",
+  "runs/no-position/seed-44/best.pt": "4171f9cd11765bd6815c23cfc364b17ec88c8ec4bbe248a1b352023458b47d92",
+  "runs/transformer/seed-42/best.pt": "493f820e09c38f21d4d5a6a9a061cb01f3b5f5fb6613bd50822f9323fc802c2c",
+  "runs/transformer/seed-43/best.pt": "3b17a173cce2bc2b892d732065972f0c484d348dca46427f8786f86e59e7fd86",
+  "runs/transformer/seed-44/best.pt": "69edf445f572099393ee83df13b71e378c053e3bb0cb00b30baf861d61597945"
+}

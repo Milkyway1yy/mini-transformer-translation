@@ -1,0 +1,15 @@
+{
+  "model": {
+    "architecture": "transformer",
+    "d": 128,
+    "layers": 2,
+    "heads": 4,
+    "dropout": 0.15,
+    "position": true
+  },
+  "batch_size": 96,
+  "epochs": 20,
+  "lr": 0.001,
+  "warmup": 400,
+  "label_smoothing": 0.1
+}

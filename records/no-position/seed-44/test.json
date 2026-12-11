@@ -1,0 +1,14 @@
+{
+  "checkpoint_sha256": "4171f9cd11765bd6815c23cfc364b17ec88c8ec4bbe248a1b352023458b47d92",
+  "selected_epoch": 19,
+  "seed": 44,
+  "test_sentences": 1500,
+  "decoding": "greedy, max72 subword pieces",
+  "seconds": 1.3111237499979325,
+  "metrics": {
+    "bleu": 28.808022556960086,
+    "chrf": 25.154064501308156,
+    "bleu_signature": "nrefs:1|case:mixed|eff:no|tok:zh|smooth:exp|version:2.6.0",
+    "chrf_signature": "nrefs:1|case:mixed|eff:yes|nc:6|nw:0|space:no|version:2.6.0"
+  }
+}

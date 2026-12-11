@@ -1,0 +1,8 @@
+{
+  "finetune.py": "e126fb3ababa644ce3f4905a9e89da2b587d1c424f1eafa882900f0d8bb0d20e",
+  "runs/pretrained/best/model.safetensors": "68d2678a5d4d82158a331b78e85890227aea594cf170260d2fc29114bddf0124",
+  "runs/pretrained/baseline.json": "0d0ea93d0fc55126f448bf3b501332969381f7dd4e96e9a767ab0ee35b53506d",
+  "runs/pretrained/selected.json": "f3ab1a5671385528f57e0c43897fdf5cb428fb87743d8ce1238c80b24b3ea6e0",
+  "runs/pretrained/history.json": "09e7b417d750fc4ae6836b3bdc3a090c490f234eca8311d3976b3d5c6067a977",
+  "runs/pretrained/protocol.json": "9594a3df69045eb970d7b54275a9e68d54149216b404838b208e892c8f352cfb"
+}

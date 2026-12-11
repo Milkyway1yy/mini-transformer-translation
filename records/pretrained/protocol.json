@@ -1,0 +1,19 @@
+{
+  "model": "pretrained/opus-mt-en-zh",
+  "revision": "408d9bc410a388e1d9aef112a2daba955b945255",
+  "device": "mps",
+  "epochs": 3,
+  "batch_size": 8,
+  "out": "runs/pretrained",
+  "seed": 42,
+  "lr": 2e-05,
+  "prefix": ">>cmn_Hans<< ",
+  "beam": 4,
+  "max_new_tokens": 96,
+  "data_sha256": {
+    "train": "e56e4b85ab22716bd7d3512947fcf6d509d0e9e54d55b6d4e2d8a6cbab430896",
+    "val": "819d008c3f354c312dfc520eabce4b360c538a0319d91a11134e208ed32bebbf",
+    "test": "82c056a275b5d089b9917ab77c36c6516c8e53dba0da8f423ade32e2899b9d8c"
+  },
+  "caveat": "Pretraining overlap with Tatoeba cannot be ruled out; this is not an unseen-data benchmark."
+}

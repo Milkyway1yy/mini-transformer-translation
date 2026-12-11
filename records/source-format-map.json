@@ -1,0 +1,22 @@
+{
+  "nmt/__init__.py": {
+    "before_sha256": "57c875ca158ac36953be2713a7fcee46eb5e148f5f590afa402e63d023d43b91",
+    "ast_sha256": "d2ec7715d761edac604bca2cae7458ac999ba8657694ff987af4eb8b608f01f8",
+    "after_sha256": "57c875ca158ac36953be2713a7fcee46eb5e148f5f590afa402e63d023d43b91"
+  },
+  "nmt/data.py": {
+    "before_sha256": "b41df5a81e1e93d396915135d1bfacf5b0010de3e61916c916a0b5b8fcaf7035",
+    "ast_sha256": "187e0ed654e1cf7660928151930bb639db7b09fdeb50e0f5823d7fc0fe0ec56d",
+    "after_sha256": "5cd8807fd300d74ff32c2e369be8066a92961af2d1cc24699370b3a2a28a6866"
+  },
+  "nmt/engine.py": {
+    "before_sha256": "bc6151594af1cf0c67fab98f311ac26698f33ecd448f27c4773128fb1858ad7d",
+    "ast_sha256": "7fbe6db3989e22950385808c6b7a9dd12cbbfcacf8013cf0b677c38ebe17f7af",
+    "after_sha256": "107cb5b1e6b5b6758558e345e5defefc823116f25777acb2f6bd3ea7bfcd2dab"
+  },
+  "nmt/models.py": {
+    "before_sha256": "3280285806821532675728ff512522845c610f07ce0e9bdb33a56d4be7184e0c",
+    "ast_sha256": "6dab9e0871bb9788501b1e7cacdd5699e2968d9bb81bd6623de58c72a8a88202",
+    "after_sha256": "48210ea48c025eb9081687a60af75b12e5c0986954706dc447e10df753c1b0c3"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "variants": [
+    "transformer",
+    "no-position",
+    "gru"
+  ],
+  "device": "cpu",
+  "epochs": 20,
+  "checkpoint_selection": "minimum validation token NLL",
+  "test_policy": "do not evaluate until all nine best checkpoints are sealed",
+  "configs": {
+    "gru.json": "1284544b176d180fc9e7f1d49216f13b31fc6558804f27d60a2c56748315d3cb",
+    "no-position.json": "d5b786f22544a3eb77016921814a3bf356a826f053e7079b3750ee0519dbf2ff",
+    "transformer.json": "50bf83079d60a5d28bbfb1acbee8605a9dc4476342d26cc94c27380a9aec1f41"
+  },
+  "data_manifest": "af6a35e6775dbb521f7b6e1add9fd9a3fd6154d3fd65a83214604e44d81b1e97",
+  "source": {
+    "nmt/__init__.py": "57c875ca158ac36953be2713a7fcee46eb5e148f5f590afa402e63d023d43b91",
+    "nmt/data.py": "b41df5a81e1e93d396915135d1bfacf5b0010de3e61916c916a0b5b8fcaf7035",
+    "nmt/engine.py": "bc6151594af1cf0c67fab98f311ac26698f33ecd448f27c4773128fb1858ad7d",
+    "nmt/models.py": "3280285806821532675728ff512522845c610f07ce0e9bdb33a56d4be7184e0c"
+  }
+}
